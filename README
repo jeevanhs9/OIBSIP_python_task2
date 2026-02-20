@@ -1,0 +1,21 @@
+# OIBSIP Python Programming Internship
+
+## Task: Weather App
+
+### Objective:
+The objective of this task is to build a Python application that fetches and displays real-time weather information using an API.
+
+### Steps Performed:
+- Collected city name from user
+- Connected to weather API
+- Retrieved temperature and weather conditions
+- Displayed formatted weather details
+
+### Tools & Technologies Used:
+- Python
+- OpenWeather API (or your API name)
+- PyCharm
+- Requests library
+
+### Outcome:
+Successfully developed a weather application that fetches live weather data. This project improved my understanding of APIs and JSON data handling in Python.
